@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esempio HTML + JavaScript</title>
+</head>
+<body>
+    <h1>Benvenuto nella pagina!</h1>
+    <p id="message">Clicca il bottone per cambiare questo testo.</p>
+    
+    <button onclick="cambiaTesto()">Cambia testo</button>
+
+    <script>
+        // Funzione JavaScript che cambia il testo del paragrafo
+        function cambiaTesto() {
+            document.getElementById("message").innerHTML = "Hai cliccato il bottone!";
+        }
+    </script>
+</body>
+</html>
